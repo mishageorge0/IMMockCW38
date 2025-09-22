@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","ns/incidents/test/integration/pages/IncidentsList","ns/incidents/test/integration/pages/IncidentsObjectPage"],function(n,e,t){"use strict";var s=new n({launchUrl:sap.ui.require.toUrl("ns/incidents")+"/index.html",pages:{onTheIncidentsList:e,onTheIncidentsObjectPage:t},async:true});return s});
+//# sourceMappingURL=JourneyRunner.js.map
